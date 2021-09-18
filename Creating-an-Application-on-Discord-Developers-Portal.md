@@ -16,4 +16,4 @@ Creating an application on discord is an easy work follow the given steps and by
 
 ![CLICK CREATE](https://i.imgur.com/2U1nqVy.png)
 
-### Now we'll see how to make a bot in the application we made
+### Now we'll see how to make a bot in the application we made 
